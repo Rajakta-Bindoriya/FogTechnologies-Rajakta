@@ -1,0 +1,16 @@
+.landing-page {
+    /* Add styles based on your Figma design */
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .landing-page img {
+    width: 100%;
+    max-width: 600px;
+  }
+  
+  .landing-page h1 {
+    font-size: 2.5rem;
+    margin-top: 20px;
+  }
+  

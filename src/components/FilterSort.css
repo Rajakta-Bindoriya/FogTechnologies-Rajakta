@@ -1,0 +1,21 @@
+/* FilterSort.css */
+.filter-sort {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .filter-sort select, .filter-sort input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  
+  .filter-sort select {
+    width: 200px;
+  }
+  
+  .filter-sort input {
+    width: calc(100% - 22px); /* Adjust width based on padding and border */
+  }
